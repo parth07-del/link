@@ -1,0 +1,2 @@
+trivy   https://github.com/aquasecurity/trivy/release/latest/
+honeypot   http://downloads.sourceforge.net/project/pentbox18realised/pentbox-1.8.tar.gz 
